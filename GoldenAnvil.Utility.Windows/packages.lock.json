@@ -2,12 +2,6 @@
   "version": 2,
   "dependencies": {
     "net9.0-windows7.0": {
-      "Microsoft.DotNet.UpgradeAssistant.Extensions.Default.Analyzers": {
-        "type": "Direct",
-        "requested": "[0.4.421302, 0.4.421302]",
-        "resolved": "0.4.421302",
-        "contentHash": "yZinZEQ/0ciwMB5zOlUF56UeDDJRp2lc/AFJFptLHOxkY+sxa68ictkbcinWn8lvs7oePJhLJBic7mdBGiQksA=="
-      },
       "Microsoft.Windows.Compatibility": {
         "type": "Direct",
         "requested": "[10.0.13, 10.0.13]",

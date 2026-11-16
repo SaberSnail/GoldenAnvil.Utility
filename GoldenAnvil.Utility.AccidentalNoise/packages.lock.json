@@ -1,7 +1,7 @@
 {
   "version": 2,
   "dependencies": {
-    "net8.0": {
+    "net9.0": {
       "JetBrains.Annotations": {
         "type": "Direct",
         "requested": "[10.4.0, 10.4.0]",
@@ -10,12 +10,6 @@
         "dependencies": {
           "System.Runtime": "4.1.0"
         }
-      },
-      "Microsoft.DotNet.UpgradeAssistant.Extensions.Default.Analyzers": {
-        "type": "Direct",
-        "requested": "[0.2.237901, 0.2.237901]",
-        "resolved": "0.2.237901",
-        "contentHash": "lL784xk3D92b1alLbTwnbQ4cpuKf6utBNp8kL7CDpu5w3PxIh2kHSkamqh4kzgWtx4MK64lsvjIh8gNT94fv/w=="
       },
       "Microsoft.NETCore.Platforms": {
         "type": "Transitive",
@@ -37,7 +31,16 @@
         }
       },
       "goldenanvil.utility": {
-        "type": "Project"
+        "type": "Project",
+        "dependencies": {
+          "System.Data.DataSetExtensions": "[4.5.0, 4.5.0]"
+        }
+      },
+      "System.Data.DataSetExtensions": {
+        "type": "CentralTransitive",
+        "requested": "[4.5.0, 4.5.0]",
+        "resolved": "4.5.0",
+        "contentHash": "221clPs1445HkTBZPL+K9sDBdJRB8UN8rgjO3ztB0CQ26z//fmJXtlsr6whGatscsKGBrhJl5bwJuKSA8mwFOw=="
       }
     }
   }

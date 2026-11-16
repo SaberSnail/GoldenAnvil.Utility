@@ -15,11 +15,6 @@
     <PackageVersion Include="System.Data.DataSetExtensions" Version="[4.5.0]" />
   </ItemGroup>
 
-  <!-- Analyzers that run in the compiler while building. They aren't part of what's built. -->
-  <ItemGroup Label="Analyzers">
-    <PackageVersion Include="Microsoft.DotNet.UpgradeAssistant.Extensions.Default.Analyzers" Version="[0.4.421302]" />
-  </ItemGroup>
-
   <ItemGroup Label="Testing">
     <PackageVersion Include="coverlet.collector" Version="[6.0.0]" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="[17.8.0]" />
