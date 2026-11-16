@@ -1,0 +1,31 @@
+<Project>
+
+  <!--
+    Every package's version is set here, pinned exactly ([x]), so no other version can be used. See "Third-Party
+    Packages" in Dependencies.md before adding or updating one.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageVersion Include="JetBrains.Annotations" Version="[10.4.0]" />
+    <PackageVersion Include="Microsoft.Windows.Compatibility" Version="[10.0.13]" />
+    <PackageVersion Include="Microsoft.Xaml.Behaviors.Wpf" Version="[1.1.142]" />
+    <PackageVersion Include="System.Data.DataSetExtensions" Version="[4.5.0]" />
+  </ItemGroup>
+
+  <!-- Analyzers that run in the compiler while building. They aren't part of what's built. -->
+  <ItemGroup Label="Analyzers">
+    <PackageVersion Include="Microsoft.DotNet.UpgradeAssistant.Extensions.Default.Analyzers" Version="[0.4.421302]" />
+  </ItemGroup>
+
+  <ItemGroup Label="Testing">
+    <PackageVersion Include="coverlet.collector" Version="[6.0.0]" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="[17.8.0]" />
+    <PackageVersion Include="NUnit" Version="[3.14.0]" />
+    <PackageVersion Include="NUnit.Analyzers" Version="[3.9.0]" />
+    <PackageVersion Include="NUnit3TestAdapter" Version="[4.5.0]" />
+  </ItemGroup>
+
+</Project>
