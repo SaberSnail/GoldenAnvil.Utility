@@ -5,14 +5,14 @@ namespace GoldenAnvil.Utility
 {
 	public static class RandomUtility
 	{
+		/// <summary>
+		/// Shuffles the list in place (Fisher-Yates), with every order equally likely.
+		/// </summary>
 		public static void Shuffle<T>(this Random rng, IList<T> list)
 		{
-			if (list.Count <= 1)
-				return;
-
-			for (int i = 0; i < list.Count - 2; i++)
+			for (int i = 0; i < list.Count - 1; i++)
 			{
-				var j = rng.Next(i, list.Count - 1);
+				var j = rng.Next(i, list.Count);
 				T value = list[i];
 				list[i] = list[j];
 				list[j] = value;
